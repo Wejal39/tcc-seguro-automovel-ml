@@ -1,0 +1,29 @@
+{
+  "com_todas": {
+    "colsample_bytree": 0.6028265220878869,
+    "learning_rate": 0.022306242504141576,
+    "max_depth": 5,
+    "min_child_weight": 10,
+    "n_estimators": 810,
+    "reg_lambda": 1,
+    "subsample": 0.6186662652854461
+  },
+  "sem_regiao": {
+    "colsample_bytree": 0.6028265220878869,
+    "learning_rate": 0.022306242504141576,
+    "max_depth": 5,
+    "min_child_weight": 10,
+    "n_estimators": 810,
+    "reg_lambda": 1,
+    "subsample": 0.6186662652854461
+  },
+  "sem_sexo": {
+    "colsample_bytree": 0.6028265220878869,
+    "learning_rate": 0.022306242504141576,
+    "max_depth": 5,
+    "min_child_weight": 10,
+    "n_estimators": 810,
+    "reg_lambda": 1,
+    "subsample": 0.6186662652854461
+  }
+}

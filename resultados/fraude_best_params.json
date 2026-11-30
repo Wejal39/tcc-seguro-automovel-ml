@@ -1,0 +1,30 @@
+{
+  "xgb": {
+    "max_depth": 3,
+    "min_child_weight": 5,
+    "reg_lambda": 1.0,
+    "n_estimators": 26
+  },
+  "grade": {
+    "max_depth": [
+      3,
+      4
+    ],
+    "min_child_weight": [
+      5,
+      10
+    ],
+    "reg_lambda": [
+      1,
+      5,
+      10
+    ]
+  },
+  "valor_medio_sinistro": 60081.56565656565,
+  "custo_auditoria": 1802.4469696969695,
+  "custo_auditoria_frac_V": 0.03,
+  "custo_fp_extra": 6008.156565656565,
+  "custo_fp_frac_V": 0.1,
+  "unidade": "unidades monetarias (estudo de caso didatico)",
+  "limiar_teorico": 0.1181818181818182
+}

@@ -1,0 +1,22 @@
+{
+  "categoricas": [
+    "categoria_veiculo",
+    "regiao",
+    "sexo"
+  ],
+  "numericas": [
+    "ano_modelo",
+    "is_media",
+    "idade_ord",
+    "idade_nao_inf"
+  ],
+  "colunas_X": [
+    "categoria_veiculo",
+    "regiao",
+    "sexo",
+    "ano_modelo",
+    "is_media",
+    "idade_ord",
+    "idade_nao_inf"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "xgb_best_params": {
+    "colsample_bytree": 0.6028265220878869,
+    "learning_rate": 0.022306242504141576,
+    "max_depth": 5,
+    "min_child_weight": 10,
+    "n_estimators": 810,
+    "reg_lambda": 1,
+    "subsample": 0.6186662652854461
+  },
+  "xgb_objetivo": "reg:tweedie",
+  "tweedie_variance_power": 1.5,
+  "xgb_melhor_mae_cv_ponderado": 297.66024371231447,
+  "n_amostra_tuning": 400000,
+  "rf_params": {
+    "n_estimators": 50,
+    "max_depth": 12,
+    "min_samples_split": 5
+  },
+  "rf_params_origem": "GridSearch de 2026-09-13 (fixo)",
+  "split": "grupo"
+}

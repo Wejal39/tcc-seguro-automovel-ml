@@ -1,0 +1,23 @@
+# Dados brutos grandes (baixar do Kaggle; ver dados/LEIA-ME.txt)
+dados/dataset_autoseg.csv
+dados/*.csv
+
+# Artefatos pesados gerados pela execução
+resultados/cache/
+resultados/modelos/
+*.joblib
+*.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Documentos do TCC e sistema
+*.docx
+*.pdf
+~$*
+.DS_Store
+Thumbs.db

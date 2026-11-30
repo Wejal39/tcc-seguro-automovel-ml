@@ -1,0 +1,22 @@
+{
+  "leitura_csv": {
+    "linhas_no_arquivo": 3244940,
+    "linhas_lidas": 3244940,
+    "linhas_descartadas_on_bad_lines": 0,
+    "avisos_parser": 0
+  },
+  "linhas_validas_apos_filtro": 3244940,
+  "estrategia_split": "grupo",
+  "n_treino": 2613811,
+  "n_teste": 631129,
+  "grupos_distintos_treino": 6769,
+  "colunas_X": [
+    "categoria_veiculo",
+    "regiao",
+    "sexo",
+    "ano_modelo",
+    "is_media",
+    "idade_ord",
+    "idade_nao_inf"
+  ]
+}
