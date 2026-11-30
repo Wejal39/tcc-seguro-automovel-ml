@@ -1,4 +1,3 @@
 Coloque aqui (ou aponte a variável de ambiente TCC_DADOS_DIR para a pasta onde estão):
   - dataset_autoseg.csv  -> baixar em https://www.kaggle.com/datasets/ex0ticone/car-insurance-policies-from-brazil
-  - Worksheet in Case Study question 2.xlsx  -> já incluída no repositório
-sinistros_fatais.csv NÃO é mais necessário (EDA removida do fluxo de fraude).
+  - Worksheet in Case Study question 2.xlsx  -> baixar em https://www.kaggle.com/datasets/arpan129/insurance-fraud-detection

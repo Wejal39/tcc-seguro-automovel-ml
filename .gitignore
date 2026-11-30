@@ -1,6 +1,7 @@
 # Dados brutos grandes (baixar do Kaggle; ver dados/LEIA-ME.txt)
 dados/dataset_autoseg.csv
 dados/*.csv
+dados/*.xlsx
 
 # Artefatos pesados gerados pela execução
 resultados/cache/

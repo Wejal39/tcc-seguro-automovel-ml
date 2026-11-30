@@ -11,12 +11,12 @@ Código do Trabalho de Conclusão de Curso de **Wellington Alves** no Curso Supe
 
 ## Dados
 
-Os dados **não** estão todos neste repositório. Coloque-os em `dados/` (ou aponte `TCC_DADOS_DIR` para a pasta):
+As duas bases **não** estão neste repositório: baixe-as do Kaggle e coloque-as em `dados/` (ou aponte `TCC_DADOS_DIR` para a pasta):
 
 | Arquivo | Origem | Neste repositório |
 |---|---|---|
 | `dataset_autoseg.csv` (~490 MB) | BAPTISTA, R. *Car Insurance Policies from Brazil*. Kaggle, 2023. <https://www.kaggle.com/datasets/ex0ticone/car-insurance-policies-from-brazil> (dados do Sistema AUTOSEG da SUSEP) | Não (excede o limite do GitHub) |
-| `Worksheet in Case Study question 2.xlsx` | Kaggle: <https://www.kaggle.com/code/addiyo/insurance-fraud-detection-final-kaggle-ai-agent> | Sim |
+| `Worksheet in Case Study question 2.xlsx` | ARPAN129. *Insurance Fraud Detection*. Kaggle, 2022. <https://www.kaggle.com/datasets/arpan129/insurance-fraud-detection> | Não |
 
 A pasta `resultados/` traz as tabelas (`.csv`/`.json`) e as figuras da execução final usada no texto do TCC.
 Modelos treinados (`resultados/modelos/`) e o cache da base preparada (`resultados/cache/`) não são versionados:
@@ -126,7 +126,6 @@ são só contadas. O R² de −132 do notebook antigo provavelmente vinha da ext
 `glm_gamma_coeficientes.csv` e `glm_gamma_lift_decis.csv`.
 
 ### 3.5 Fraude (`05`)
-- Removida a EDA de `sinistros_fatais.csv` (o arquivo não é mais lido).
 - XGBoost regularizado: grade `max_depth ∈ {3,4}`, `min_child_weight ∈ {5,10}`, `reg_lambda ∈ {1,5,10}`, com early stopping (100 rodadas)
   em cada dobra de validação do `StratifiedKFold(5)` **do treino** (`n_estimators` = mediana das melhores iterações, mínimo 20). O teste só é usado na avaliação final.
 - `StratifiedKFold(n_splits=5, shuffle=True, random_state=42)` gera AUC de CV e probabilidades OOF.
